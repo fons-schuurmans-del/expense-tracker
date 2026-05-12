@@ -1,0 +1,18 @@
+# Local data — never commit
+expenses.json
+*.json
+!requirements.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
